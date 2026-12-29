@@ -155,3 +155,23 @@ if (imageLightbox) {
     resetZoom();
   });
 }
+
+
+// Copy the LumenWick demo-store password.
+document.querySelectorAll('.copy-password').forEach((button) => {
+  button.addEventListener('click', async () => {
+    const password = button.dataset.copyPassword;
+    const status = button.parentElement.querySelector('.copy-password-status');
+    try {
+      await navigator.clipboard.writeText(password);
+      button.textContent = 'Copied!';
+      if (status) status.textContent = 'Password copied — paste it on the store page.';
+    } catch {
+      if (status) status.textContent = 'Copy unavailable here. Select the password above and copy it.';
+    }
+    window.setTimeout(() => {
+      button.textContent = 'Copy password';
+      if (status) status.textContent = '';
+    }, 2500);
+  });
+});
