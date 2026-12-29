@@ -37,3 +37,6 @@ html:has(.image-lightbox[open]){overflow:hidden}
   .lightbox-caption{font-size:11px}
 }
 @media(prefers-reduced-motion:reduce){.image-open img{transition:none}}
+
+.recent-work{margin-top:58px;padding-top:24px;border-top:1px solid var(--line)}.recent-work .eyebrow{margin-bottom:9px}.recent-work>p:last-child{margin:0;color:#bcb8ad;font-size:14px;line-height:1.8}
+@media(max-width:700px){.recent-work{margin-top:42px}}
