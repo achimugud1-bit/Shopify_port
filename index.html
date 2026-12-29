@@ -4,6 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#171713">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="alternate icon" href="favicon.svg">
   <meta name="description" content="David Achimugu is a Shopify developer building storefronts, fixing themes and working on custom Shopify apps.">
   <title>David Achimugu — Shopify Developer</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -119,11 +121,19 @@
     <form method="dialog" class="lightbox-close-form">
       <button class="lightbox-close" aria-label="Close enlarged image">×</button>
     </form>
+    <div class="lightbox-toolbar" aria-label="Image zoom controls">
+      <button type="button" class="zoom-button" data-zoom="out" aria-label="Zoom out">−</button>
+      <output class="zoom-level" aria-live="polite">100%</output>
+      <button type="button" class="zoom-button" data-zoom="in" aria-label="Zoom in">+</button>
+      <button type="button" class="zoom-reset">Reset</button>
+    </div>
     <figure class="lightbox-figure">
-      <img class="lightbox-image" src="" alt="">
+      <div class="lightbox-stage">
+        <img class="lightbox-image" src="" alt="">
+      </div>
       <figcaption class="lightbox-caption"></figcaption>
     </figure>
-    <p class="lightbox-hint">Press Escape or click outside the image to close</p>
+    <p class="lightbox-hint">Scroll to zoom · Drag to move · Pinch on touchscreens · Esc to close</p>
   </dialog>
 
 </body>
