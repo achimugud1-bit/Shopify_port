@@ -46,8 +46,8 @@
         </div>
         <p class="project-description">A complete demo storefront built around a home-fragrance brand. Set up the products and collections, added store policies and SEO listings, and worked on custom Liquid sections.</p>
         <div class="image-pair">
-          <figure class="project-shot"><img src="images/lumenwick-home.webp" alt="LumenWick Shopify storefront homepage" loading="lazy"><figcaption>Store homepage</figcaption></figure>
-          <figure class="project-shot"><img src="images/lumenwick-product.webp" alt="LumenWick Shopify product listing page" loading="lazy"><figcaption>Product listing</figcaption></figure>
+          <figure class="project-shot"><button class="image-open" type="button" data-full-image="images/lumenwick-home.webp" data-image-alt="LumenWick Shopify storefront homepage" aria-label="Enlarge LumenWick storefront homepage"><img src="images/lumenwick-home.webp" alt="LumenWick Shopify storefront homepage" loading="lazy"></button><figcaption>Store homepage</figcaption></figure>
+          <figure class="project-shot"><button class="image-open" type="button" data-full-image="images/lumenwick-product.webp" data-image-alt="LumenWick Shopify product listing page" aria-label="Enlarge LumenWick product listing screenshot"><img src="images/lumenwick-product.webp" alt="LumenWick Shopify product listing page" loading="lazy"></button><figcaption>Product listing</figcaption></figure>
         </div>
         <div class="project-details"><div><h4>My contribution</h4><p>Configured the storefront, organised its catalogue and worked on the homepage and theme sections.</p></div><div><h4>Tools & platform</h4><p>Shopify · Dawn theme · Liquid · Shopify admin</p></div></div>
         <div class="project-foot"><span>6 products</span><span>2 collections</span><span>Custom Liquid sections</span><span>SEO listings & store policies</span></div>
@@ -60,9 +60,9 @@
         </div>
         <p class="project-description">An embedded Shopify admin app for recording and managing customer-reported store issues. It uses Shopify metaobjects and webhooks to keep issue records organised.</p>
         <div class="image-trio">
-          <figure class="project-shot"><img src="images/help-dashboard.webp" alt="Helper Issue Tracker dashboard showing issue summary" loading="lazy"><figcaption>Issue dashboard</figcaption></figure>
-          <figure class="project-shot"><img src="images/help-create.webp" alt="Helper Issue Tracker create issue form" loading="lazy"><figcaption>Create an issue</figcaption></figure>
-          <figure class="project-shot"><img src="images/help-list.webp" alt="Helper Issue Tracker issue list with priorities and statuses" loading="lazy"><figcaption>Issue list</figcaption></figure>
+          <figure class="project-shot"><button class="image-open" type="button" data-full-image="images/help-dashboard.webp" data-image-alt="Helper Issue Tracker dashboard showing issue summary" aria-label="Enlarge Helper Issue Tracker dashboard"><img src="images/help-dashboard.webp" alt="Helper Issue Tracker dashboard showing issue summary" loading="lazy"></button><figcaption>Issue dashboard</figcaption></figure>
+          <figure class="project-shot"><button class="image-open" type="button" data-full-image="images/help-create.webp" data-image-alt="Helper Issue Tracker create issue form" aria-label="Enlarge Helper Issue Tracker create issue form"><img src="images/help-create.webp" alt="Helper Issue Tracker create issue form" loading="lazy"></button><figcaption>Create an issue</figcaption></figure>
+          <figure class="project-shot"><button class="image-open" type="button" data-full-image="images/help-list.webp" data-image-alt="Helper Issue Tracker issue list with priorities and statuses" aria-label="Enlarge Helper Issue Tracker issue list"><img src="images/help-list.webp" alt="Helper Issue Tracker issue list with priorities and statuses" loading="lazy"></button><figcaption>Issue list</figcaption></figure>
         </div>
         <div class="project-details"><div><h4>What it does</h4><p>Lets a store team record customer-reported problems, review issue details and track their status from the Shopify admin.</p></div><div><h4>Tools & platform</h4><p>Remix · React · Shopify Admin · Metaobjects · Webhooks</p></div></div>
         <div class="project-foot"><span>Embedded Shopify app</span><span>Issue creation</span><span>Status tracking</span><span>Shop-specific records</span></div>
@@ -114,5 +114,17 @@
   </main>
 
   <footer class="site-footer wrap"><a class="wordmark" href="#top">David Achimugu<span>.</span></a><span>David Achimugu · Shopify Developer</span><a href="#top">Back to top ↑</a><span class="copyright">© <span id="year">2026</span></span></footer>
+
+  <dialog class="image-lightbox" id="image-lightbox" aria-label="Enlarged project screenshot">
+    <form method="dialog" class="lightbox-close-form">
+      <button class="lightbox-close" aria-label="Close enlarged image">×</button>
+    </form>
+    <figure class="lightbox-figure">
+      <img class="lightbox-image" src="" alt="">
+      <figcaption class="lightbox-caption"></figcaption>
+    </figure>
+    <p class="lightbox-hint">Press Escape or click outside the image to close</p>
+  </dialog>
+
 </body>
 </html>
