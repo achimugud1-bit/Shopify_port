@@ -19,3 +19,30 @@ if (toggle && nav) {
 
 const year = document.querySelector('#year');
 if (year) year.textContent = new Date().getFullYear();
+
+const imageLightbox = document.querySelector('#image-lightbox');
+const lightboxImage = imageLightbox?.querySelector('.lightbox-image');
+const lightboxCaption = imageLightbox?.querySelector('.lightbox-caption');
+
+document.querySelectorAll('.image-open').forEach((button) => {
+  button.addEventListener('click', () => {
+    if (!imageLightbox || !lightboxImage) return;
+    const fullImage = button.dataset.fullImage;
+    const imageAlt = button.dataset.imageAlt || button.querySelector('img')?.alt || 'Project screenshot';
+    if (!fullImage) return;
+    lightboxImage.src = fullImage;
+    lightboxImage.alt = imageAlt;
+    if (lightboxCaption) lightboxCaption.textContent = imageAlt;
+    imageLightbox.showModal();
+  });
+});
+
+if (imageLightbox) {
+  imageLightbox.addEventListener('click', (event) => {
+    if (event.target === imageLightbox) imageLightbox.close();
+  });
+
+  imageLightbox.addEventListener('close', () => {
+    if (lightboxImage) lightboxImage.removeAttribute('src');
+  });
+}
