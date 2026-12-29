@@ -40,3 +40,14 @@ html:has(.image-lightbox[open]){overflow:hidden}
 
 .recent-work{margin-top:58px;padding-top:24px;border-top:1px solid var(--line)}.recent-work .eyebrow{margin-bottom:9px}.recent-work>p:last-child{margin:0;color:#bcb8ad;font-size:14px;line-height:1.8}
 @media(max-width:700px){.recent-work{margin-top:42px}}
+
+
+/* LumenWick demo storefront access */
+.lumen-access{display:flex;align-items:flex-end;gap:22px;flex-wrap:wrap}
+.store-password{display:grid;grid-template-columns:auto auto;align-items:center;column-gap:12px;row-gap:2px;border:1px solid #51483b;background:#211f19;padding:10px 13px}
+.store-password-label{grid-column:1/-1;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.store-password-value{font:700 25px/1.2 var(--font-display);letter-spacing:.03em;color:var(--paper)}
+.copy-password{border:1px solid #8b654a;background:transparent;color:var(--paper);font:500 11px var(--font-body);padding:8px 11px;cursor:pointer}
+.copy-password:hover,.copy-password:focus-visible{background:var(--accent);border-color:var(--accent);color:#171713}
+.copy-password-status{grid-column:1/-1;min-height:15px;font-size:10px;color:var(--green)}
+@media(max-width:700px){.lumen-access{align-items:flex-start;flex-direction:column;gap:14px}.store-password{width:max-content;max-width:100%}}
